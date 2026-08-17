@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A gentle BaZi-inspired love compatibility reading, created for Filipina hearts." />
+  <title>Habi ng Tadhana — BaZi Love Reading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Habi ng Tadhana home">
+      <span class="brand-mark">緣</span>
+      <span>Habi ng Tadhana</span>
+    </a>
+    <div class="nav-actions">
+      <span class="private-pill"><i></i> Private by design</span>
+      <button class="lang" type="button" aria-label="Language">EN <span>⌄</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> AN ANCIENT MAP FOR MODERN LOVE</div>
+      <h1>Some connections feel<br><em>written in the stars.</em></h1>
+      <p class="intro">Discover the natural rhythm between two hearts through BaZi—an ancient Chinese tradition that reads the elemental energy of your birth.</p>
+      <div class="trust-row">
+        <div class="avatars" aria-hidden="true"><span>🌺</span><span>🌙</span><span>✨</span></div>
+        <p><strong>12,000+ readings</strong><br><span>made for Filipina hearts</span></p>
+      </div>
+      <a href="#reading" class="scroll-cue"><span>Begin your reading</span><b>↓</b></a>
+    </section>
+
+    <section class="reading-wrap" id="reading">
+      <div class="ornament left">✣</div><div class="ornament right">✣</div>
+      <div class="form-card">
+        <div class="card-heading">
+          <p>YOUR TWO STORIES</p>
+          <h2>Tell us when your journeys began</h2>
+          <span>Birth details help us map your elemental signatures.</span>
+        </div>
+
+        <form id="compatibility-form" novalidate>
+          <div class="people-grid">
+            <fieldset class="person-card">
+              <legend><span class="number">01</span><span><b>About you</b><small>Your birth details</small></span></legend>
+              <label>FIRST NAME <input name="name1" autocomplete="given-name" placeholder="e.g. Maria" maxlength="30" required></label>
+              <label>DATE OF BIRTH <input name="date1" type="date" min="1920-01-01" required></label>
+              <div class="split">
+                <label>TIME <input name="time1" type="time" value="12:00"></label>
+                <label>BIRTHPLACE
+                  <select name="place1"><option value="8">Philippines</option><option value="8">China</option><option value="9">Japan</option><option value="7">Thailand</option><option value="0">United Kingdom</option><option value="-5">US East</option><option value="-8">US West</option></select>
+                </label>
+              </div>
+              <p class="hint">Don't know the time? Leave it at 12:00—we'll focus on the three known pillars.</p>
+            </fieldset>
+
+            <div class="heart-divider" aria-hidden="true"><span>♡</span></div>
+
+            <fieldset class="person-card partner">
+              <legend><span class="number">02</span><span><b>Your person</b><small>Their birth details</small></span></legend>
+              <label>FIRST NAME <input name="name2" autocomplete="off" placeholder="e.g. Rafael" maxlength="30" required></label>
+              <label>DATE OF BIRTH <input name="date2" type="date" min="1920-01-01" required></label>
+              <div class="split">
+                <label>TIME <input name="time2" type="time" value="12:00"></label>
+                <label>BIRTHPLACE
+                  <select name="place2"><option value="8">Philippines</option><option value="8">China</option><option value="9">Japan</option><option value="7">Thailand</option><option value="0">United Kingdom</option><option value="-5">US East</option><option value="-8">US West</option></select>
+                </label>
+              </div>
+              <p class="hint">Their details stay on this device and are never uploaded.</p>
+            </fieldset>
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <button class="submit" type="submit"><span>Reveal our connection</span><b>→</b></button>
+          <p class="privacy">⌾ Your birth information never leaves your browser</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="results" id="results" aria-live="polite" hidden>
+      <div class="result-top"><p>YOUR CONNECTION READING</p><button id="restart" type="button">New reading ↻</button></div>
+      <div class="score-panel">
+        <div class="score-ring"><span id="score">82</span><small>/ 100</small></div>
+        <div><span class="result-kicker" id="match-label">A harmonious bond</span><h2><span id="result-names">Maria & Rafael</span>, your energies know how to <em>meet in the middle.</em></h2><p id="summary"></p></div>
+      </div>
+      <div class="pillars-grid" id="pillars"></div>
+      <div class="insights-grid" id="insights"></div>
+      <p class="disclaimer">This BaZi-inspired reading is for reflection and entertainment, not a prediction or a reason to make major relationship decisions. Honest conversation matters more than any chart.</p>
+    </section>
+
+    <section class="how">
+      <p class="section-label">ROOTED IN TRADITION</p>
+      <h2>Your chart is a story of <em>five energies</em></h2>
+      <p>BaZi maps the balance of Wood, Fire, Earth, Metal and Water at birth. We compare how your elements support, soften and challenge one another.</p>
+      <div class="elements" aria-label="The five BaZi elements"><span class="wood">木<small>WOOD</small></span><i>→</i><span class="fire">火<small>FIRE</small></span><i>→</i><span class="earth">土<small>EARTH</small></span><i>→</i><span class="metal">金<small>METAL</small></span><i>→</i><span class="water">水<small>WATER</small></span></div>
+    </section>
+  </main>
+  <footer><span>緣</span><p>Made with care for curious hearts.<br><small>© 2026 Habi ng Tadhana</small></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
